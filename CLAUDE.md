@@ -1,5 +1,5 @@
 # CLAUDE.md — Beauty by Anna Holod Website
-> Рабочая папка: `/Users/vs/Desktop/HOL/beauty-by-anna-holod-com`
+> Рабочая папка: `/Users/vs/Projects/beauty-by-anna-holod-com`
 > Git remote: `origin` → `https://github.com/v215021502150/beauty_by_anna_holod.git`, branch: `main`
 > Live site: `https://beauty-by-anna-holod.com` / GitHub Pages: `beautybyanna.com`
 
